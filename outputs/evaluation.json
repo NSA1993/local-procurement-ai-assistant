@@ -1,0 +1,560 @@
+{
+  "keyword": {
+    "number_of_queries": 20,
+    "k": 3,
+    "hit_at_1": 0.95,
+    "mean_recall_at_k": 1.0,
+    "mrr_at_k": 0.975,
+    "per_query": [
+      {
+        "query": "What information goes in a purchase requisition?",
+        "relevant": [
+          "DEMO-01"
+        ],
+        "retrieved": [
+          "DEMO-01",
+          "DEMO-04",
+          "DEMO-05"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "How do we qualify a new vendor?",
+        "relevant": [
+          "DEMO-02"
+        ],
+        "retrieved": [
+          "DEMO-02",
+          "DEMO-03",
+          "DEMO-04"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "What should an RFQ specify?",
+        "relevant": [
+          "DEMO-03"
+        ],
+        "retrieved": [
+          "DEMO-03"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "When may a PO be issued?",
+        "relevant": [
+          "DEMO-04"
+        ],
+        "retrieved": [
+          "DEMO-04"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "What happens to damaged goods at receiving?",
+        "relevant": [
+          "DEMO-05"
+        ],
+        "retrieved": [
+          "DEMO-05",
+          "DEMO-10"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "How are physical count discrepancies handled?",
+        "relevant": [
+          "DEMO-06"
+        ],
+        "retrieved": [
+          "DEMO-06",
+          "DEMO-05",
+          "DEMO-10"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "How is the replenishment trigger related to safety stock?",
+        "relevant": [
+          "DEMO-07"
+        ],
+        "retrieved": [
+          "DEMO-07",
+          "DEMO-05",
+          "DEMO-06"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "How should we handle an urgent request for materials?",
+        "relevant": [
+          "DEMO-08"
+        ],
+        "retrieved": [
+          "DEMO-08",
+          "DEMO-03",
+          "DEMO-14"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "How should forecast error and bias be reviewed?",
+        "relevant": [
+          "DEMO-09"
+        ],
+        "retrieved": [
+          "DEMO-09",
+          "DEMO-13"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "Which records are needed for a three-way match?",
+        "relevant": [
+          "DEMO-10"
+        ],
+        "retrieved": [
+          "DEMO-10",
+          "DEMO-01",
+          "DEMO-02"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "Who is allowed to access restricted documents?",
+        "relevant": [
+          "DEMO-11"
+        ],
+        "retrieved": [
+          "DEMO-11",
+          "DEMO-12",
+          "DEMO-08"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "What belongs in an audit trail?",
+        "relevant": [
+          "DEMO-12"
+        ],
+        "retrieved": [
+          "DEMO-12"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "How do we assess a supplier's delivery performance?",
+        "relevant": [
+          "DEMO-13"
+        ],
+        "retrieved": [
+          "DEMO-13",
+          "DEMO-04",
+          "DEMO-01"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "What should a warehouse picker verify before dispatch?",
+        "relevant": [
+          "DEMO-14"
+        ],
+        "retrieved": [
+          "DEMO-14"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "How do we deal with a shipment that does not match its order?",
+        "relevant": [
+          "DEMO-05"
+        ],
+        "retrieved": [
+          "DEMO-01",
+          "DEMO-05",
+          "DEMO-10"
+        ],
+        "hit_at_1": 0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 0.5
+      },
+      {
+        "query": "What happens when a payment invoice has a quantity discrepancy?",
+        "relevant": [
+          "DEMO-10"
+        ],
+        "retrieved": [
+          "DEMO-10",
+          "DEMO-01",
+          "DEMO-04"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "How are forecast assumptions documented?",
+        "relevant": [
+          "DEMO-09"
+        ],
+        "retrieved": [
+          "DEMO-09",
+          "DEMO-01",
+          "DEMO-07"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "Where are supplier onboarding decisions retained?",
+        "relevant": [
+          "DEMO-02"
+        ],
+        "retrieved": [
+          "DEMO-02",
+          "DEMO-03",
+          "DEMO-04"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "Can a stock planning trigger automatically authorise buying?",
+        "relevant": [
+          "DEMO-07"
+        ],
+        "retrieved": [
+          "DEMO-07",
+          "DEMO-05",
+          "DEMO-06"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "Which documents should be protected and how is access assigned?",
+        "relevant": [
+          "DEMO-11"
+        ],
+        "retrieved": [
+          "DEMO-11",
+          "DEMO-12",
+          "DEMO-08"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      }
+    ]
+  },
+  "tfidf": {
+    "number_of_queries": 20,
+    "k": 3,
+    "hit_at_1": 0.95,
+    "mean_recall_at_k": 1.0,
+    "mrr_at_k": 0.975,
+    "per_query": [
+      {
+        "query": "What information goes in a purchase requisition?",
+        "relevant": [
+          "DEMO-01"
+        ],
+        "retrieved": [
+          "DEMO-01",
+          "DEMO-04",
+          "DEMO-11"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "How do we qualify a new vendor?",
+        "relevant": [
+          "DEMO-02"
+        ],
+        "retrieved": [
+          "DEMO-02",
+          "DEMO-13",
+          "DEMO-10"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "What should an RFQ specify?",
+        "relevant": [
+          "DEMO-03"
+        ],
+        "retrieved": [
+          "DEMO-03"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "When may a PO be issued?",
+        "relevant": [
+          "DEMO-04"
+        ],
+        "retrieved": [
+          "DEMO-04"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "What happens to damaged goods at receiving?",
+        "relevant": [
+          "DEMO-05"
+        ],
+        "retrieved": [
+          "DEMO-05",
+          "DEMO-10"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "How are physical count discrepancies handled?",
+        "relevant": [
+          "DEMO-06"
+        ],
+        "retrieved": [
+          "DEMO-06",
+          "DEMO-05",
+          "DEMO-10"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "How is the replenishment trigger related to safety stock?",
+        "relevant": [
+          "DEMO-07"
+        ],
+        "retrieved": [
+          "DEMO-07",
+          "DEMO-05",
+          "DEMO-06"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "How should we handle an urgent request for materials?",
+        "relevant": [
+          "DEMO-08"
+        ],
+        "retrieved": [
+          "DEMO-08",
+          "DEMO-03",
+          "DEMO-14"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "How should forecast error and bias be reviewed?",
+        "relevant": [
+          "DEMO-09"
+        ],
+        "retrieved": [
+          "DEMO-09",
+          "DEMO-13"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "Which records are needed for a three-way match?",
+        "relevant": [
+          "DEMO-10"
+        ],
+        "retrieved": [
+          "DEMO-10",
+          "DEMO-02",
+          "DEMO-01"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "Who is allowed to access restricted documents?",
+        "relevant": [
+          "DEMO-11"
+        ],
+        "retrieved": [
+          "DEMO-11",
+          "DEMO-12",
+          "DEMO-08"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "What belongs in an audit trail?",
+        "relevant": [
+          "DEMO-12"
+        ],
+        "retrieved": [
+          "DEMO-12"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "How do we assess a supplier's delivery performance?",
+        "relevant": [
+          "DEMO-13"
+        ],
+        "retrieved": [
+          "DEMO-13",
+          "DEMO-02",
+          "DEMO-04"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "What should a warehouse picker verify before dispatch?",
+        "relevant": [
+          "DEMO-14"
+        ],
+        "retrieved": [
+          "DEMO-14"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "How do we deal with a shipment that does not match its order?",
+        "relevant": [
+          "DEMO-05"
+        ],
+        "retrieved": [
+          "DEMO-10",
+          "DEMO-05",
+          "DEMO-04"
+        ],
+        "hit_at_1": 0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 0.5
+      },
+      {
+        "query": "What happens when a payment invoice has a quantity discrepancy?",
+        "relevant": [
+          "DEMO-10"
+        ],
+        "retrieved": [
+          "DEMO-10",
+          "DEMO-01",
+          "DEMO-04"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "How are forecast assumptions documented?",
+        "relevant": [
+          "DEMO-09"
+        ],
+        "retrieved": [
+          "DEMO-09",
+          "DEMO-13",
+          "DEMO-01"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "Where are supplier onboarding decisions retained?",
+        "relevant": [
+          "DEMO-02"
+        ],
+        "retrieved": [
+          "DEMO-02",
+          "DEMO-12",
+          "DEMO-13"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "Can a stock planning trigger automatically authorise buying?",
+        "relevant": [
+          "DEMO-07"
+        ],
+        "retrieved": [
+          "DEMO-07",
+          "DEMO-05",
+          "DEMO-06"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      },
+      {
+        "query": "Which documents should be protected and how is access assigned?",
+        "relevant": [
+          "DEMO-11"
+        ],
+        "retrieved": [
+          "DEMO-11",
+          "DEMO-12",
+          "DEMO-08"
+        ],
+        "hit_at_1": 1,
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {"query":"What information goes in a purchase requisition?","relevant":["DEMO-01"]},
+  {"query":"How do we qualify a new vendor?","relevant":["DEMO-02"]},
+  {"query":"What should an RFQ specify?","relevant":["DEMO-03"]},
+  {"query":"When may a PO be issued?","relevant":["DEMO-04"]},
+  {"query":"What happens to damaged goods at receiving?","relevant":["DEMO-05"]},
+  {"query":"How are physical count discrepancies handled?","relevant":["DEMO-06"]},
+  {"query":"How is the replenishment trigger related to safety stock?","relevant":["DEMO-07"]},
+  {"query":"How should we handle an urgent request for materials?","relevant":["DEMO-08"]},
+  {"query":"How should forecast error and bias be reviewed?","relevant":["DEMO-09"]},
+  {"query":"Which records are needed for a three-way match?","relevant":["DEMO-10"]},
+  {"query":"Who is allowed to access restricted documents?","relevant":["DEMO-11"]},
+  {"query":"What belongs in an audit trail?","relevant":["DEMO-12"]},
+  {"query":"How do we assess a supplier's delivery performance?","relevant":["DEMO-13"]},
+  {"query":"What should a warehouse picker verify before dispatch?","relevant":["DEMO-14"]},
+  {"query":"How do we deal with a shipment that does not match its order?","relevant":["DEMO-05"]},
+  {"query":"What happens when a payment invoice has a quantity discrepancy?","relevant":["DEMO-10"]},
+  {"query":"How are forecast assumptions documented?","relevant":["DEMO-09"]},
+  {"query":"Where are supplier onboarding decisions retained?","relevant":["DEMO-02"]},
+  {"query":"Can a stock planning trigger automatically authorise buying?","relevant":["DEMO-07"]},
+  {"query":"Which documents should be protected and how is access assigned?","relevant":["DEMO-11"]}
+]

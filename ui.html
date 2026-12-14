@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local procurement assistant</title>
+<style>
+:root{font-family:system-ui,sans-serif;color:#153046;background:#f4f7fa;line-height:1.6}
+*{box-sizing:border-box}body{margin:0}main{max-width:900px;margin:0 auto;padding:40px 20px}
+header{border-bottom:1px solid #cdd8e2;padding-bottom:18px;margin-bottom:24px}
+h1{font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.04em;line-height:1.15;margin:0 0 8px}
+p{margin:0 0 12px}.muted{color:#4c6578}.panel{background:white;border:1px solid #d8e1e8;border-radius:12px;padding:22px;margin-bottom:20px}
+label{display:block;font-weight:650;margin-bottom:8px}textarea{display:block;width:100%;border:1px solid #9bafbf;border-radius:8px;padding:12px;font:inherit;resize:vertical;min-height:90px}
+button{background:#135b63;color:#fff;border:0;border-radius:8px;padding:10px 18px;font:inherit;font-weight:650;cursor:pointer}
+button:hover{background:#0e4850}button:disabled{opacity:.6;cursor:wait}textarea:focus,button:focus-visible{outline:3px solid #8ad0d2;outline-offset:2px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.sample{background:#eaf1f4;color:#28465b;font-size:.9rem}.sample:hover{background:#dfe9ee}
+h2{font-size:1.15rem;margin:0 0 12px}h3{font-size:1.05rem;margin:6px 0}
+.result{border-left:4px solid #17828b;margin-top:14px;padding:3px 14px}
+.meta{font-size:.85rem;color:#597082}.foot{font-size:.88rem;color:#466173}
+</style>
+</head>
+<body><main>
+<header><h1>Local procurement assistant</h1><p class="muted">Offline evidence retrieval from 14 fictional supply chain policy documents.</p></header>
+<section class="panel">
+<form id="search-form">
+<label for="question">Ask a question about procurement or inventory</label>
+<textarea id="question" maxlength="500" required placeholder="How does receiving inspection handle damaged goods?"></textarea>
+<div class="actions"><button id="submit" type="submit">Find source passages</button><button class="sample" type="button" data-query="What records are needed for a three-way match?">Try invoice matching</button><button class="sample" type="button" data-query="How do we review forecast errors?">Try forecast review</button></div>
+</form></section>
+<section class="panel" aria-live="polite"><h2>Evidence</h2><p class="muted" id="status">Search to find relevant fictional sources.</p><div id="results"></div></section>
+<p class="foot">Educational demonstration only. Score indicates lexical similarity, not confidence. Sources are fictional and are not operational policy. Local execution is not a security guarantee.</p>
+</main>
+<script>
+const question=document.getElementById('question'),status=document.getElementById('status'),results=document.getElementById('results'),submit=document.getElementById('submit');
+document.querySelectorAll('[data-query]').forEach(b=>b.addEventListener('click',()=>{question.value=b.dataset.query;question.focus()}));
+document.getElementById('search-form').addEventListener('submit',async e=>{
+ e.preventDefault();results.replaceChildren();submit.disabled=true;status.textContent='Searching local documents…';
+ try{
+  const response=await fetch('/search',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({query:question.value})});
+  const data=await response.json();if(!response.ok)throw new Error(data.error||'Search failed');
+  status.textContent=data.message;
+  data.sources.forEach(s=>{
+   const article=document.createElement('article');article.className='result';
+   const meta=document.createElement('div');meta.className='meta';meta.textContent=s.id+' · similarity '+s.score.toFixed(4);
+   const title=document.createElement('h3');title.textContent=s.title;
+   const passage=document.createElement('p');passage.textContent=s.passage;
+   article.append(meta,title,passage);results.append(article);
+  });
+ }catch(error){status.textContent=error.message||'Search failed';}
+ finally{submit.disabled=false;}
+});
+</script></body></html>
